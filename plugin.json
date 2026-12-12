@@ -1,0 +1,15 @@
+{
+  "name": "neo-claude-mem",
+  "displayName": "Neo claude-mem",
+  "version": "1.0.0",
+  "description": "Neo (full Antigravity support): Persistent cross-session memory with SQLite FTS5, automatic session capture, and smart context injection.",
+  "disabled": true,
+  "suggestedPrompts": [
+    "Search project memory for past architectural decisions and bugfixes",
+    "Show a chronological timeline of recent changes in this workspace",
+    "Save our current architecture decision and testing conventions to persistent memory"
+  ],
+  "author": "Neo Antigravity Ports (based on thedotmack/claude-mem)",
+  "repository": "https://github.com/TumTechnic/Neo-claude-mem",
+  "homepage": "https://github.com/TumTechnic/Neo-claude-mem"
+}

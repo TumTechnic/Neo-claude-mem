@@ -1,0 +1,30 @@
+{
+  "neo-claude-mem": {
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "python scripts/mem_hook.py session-start",
+        "timeout": 10
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "edit_file|write_file|run_command",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python scripts/mem_hook.py post-tool",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "type": "command",
+        "command": "python scripts/mem_hook.py stop",
+        "timeout": 15
+      }
+    ]
+  }
+}

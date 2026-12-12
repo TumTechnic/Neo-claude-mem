@@ -1,0 +1,10 @@
+Neo claude-mem
+Copyright 2026 Neo Antigravity Ports
+
+This product is a native Antigravity reimplementation inspired by and based on
+the memory architecture and progressive-disclosure design of Claude-Mem
+(https://github.com/thedotmack/claude-mem):
+
+  Claude-Mem
+  Copyright 2026 Alex Newman
+  Licensed under the Apache License, Version 2.0.
