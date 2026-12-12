@@ -778,8 +778,8 @@ class MemoryStore:
         by_workspace = [
             {"workspace": r["workspace"], "name": r["workspace_name"], "count": r["c"]}
             for r in self.conn.execute(
-                f"SELECT workspace, workspace_name, COUNT(*) AS c FROM memories m {where_sql} "
-                "GROUP BY workspace, workspace_name ORDER BY c DESC LIMIT 20",
+                f"SELECT workspace, MIN(workspace_name) AS workspace_name, COUNT(*) AS c FROM memories m {where_sql} "
+                "GROUP BY workspace ORDER BY c DESC LIMIT 20",
                 params,
             ).fetchall()
         ]
